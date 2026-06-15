@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vue-tsc -b && vite build",
+    "build": "vue-tsc -b && vite build && SSR_BUILD=1 vite build && node scripts/build-ssr-html.mjs",
+    "build:ssr-html": "node scripts/build-ssr-html.mjs",
     "build:watch": "vite build --watch",
     "preview": "vite preview"
   },

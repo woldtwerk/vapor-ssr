@@ -9,14 +9,10 @@
   <body>
     <div id="app">
       <hello-world msg="Hello Vite + Vue!">
-        <template shadowrootmode="open"><section id="center"><h1>Hello Vite + Vue!</h1><button type="button" class="counter"> Count is 0</button></section><h2>Default slot</h2><slot></slot><h3>Named slot</h3><slot name="named"></slot><style>#center{display:flex;flex-direction:column;gap:25px;place-content:center;place-items:center}h1{font-size:2em;color:#42b983;margin:0}.counter{font-family:ui-monospace,Consolas,monospace;font-size:16px;padding:5px 10px;border-radius:5px;color:#aa3bff;background:rgba(170,59,255,.1);border:2px solid transparent}</style><link rel="stylesheet" href="/foo.css"></template>
-        <p>This is the default slot content.</p>
+        <hello-world msg="I'm a nested component"> </hello-world>
         <p slot="named">This is the named slot content.</p>
       </hello-world>
-      <!-- <hello-world msg="Hello Vite + Vue!">
-        <section id="center"><h1>Hello Vite + Vue!</h1><button type="button" class="counter"> Count is 0</button></section><h2>Default slot</h2><slot></slot><h3>Named slot</h3><slot name="named"></slot>
-      </hello-world> -->
     </div>
-    <script type="module" src="/dist/main.js"></script>
+    <script type="module" src="/dist/client/main.js"></script>
   </body>
 </html>

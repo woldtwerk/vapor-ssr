@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>vite-project</title>
+  </head>
+  <body>
+    <div id="app">
+      <hello-world msg="Hello Vite + Vue!"><template shadowrootmode="open"><section id="center"><h1>Hello Vite + Vue!</h1><button type="button" class="counter"> Count is 0</button><h2>Default slot</h2><slot></slot><h3>Named slot</h3><slot name="named"></slot></section><style>#center {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  place-content: center;
+  place-items: center;
+}
+
+h1 {
+  font-size: 2em;
+  color: #42b983;
+  margin: 0;
+}
+
+.counter {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: #aa3bff;
+  background: rgba(170, 59, 255, 0.1);
+  border: 2px solid transparent;
+}</style><link rel="stylesheet" href="/foo.css"></template>
+        <hello-world msg="I'm a nested component"><template shadowrootmode="open"><section id="center"><h1>I&#39;m a nested component</h1><button type="button" class="counter"> Count is 0</button><h2>Default slot</h2><slot></slot><h3>Named slot</h3><slot name="named"></slot></section><style>#center {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  place-content: center;
+  place-items: center;
+}
+
+h1 {
+  font-size: 2em;
+  color: #42b983;
+  margin: 0;
+}
+
+.counter {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: #aa3bff;
+  background: rgba(170, 59, 255, 0.1);
+  border: 2px solid transparent;
+}</style><link rel="stylesheet" href="/foo.css"></template> </hello-world>
+        <p slot="named">This is the named slot content.</p>
+      </hello-world>
+    </div>
+    <script type="module" src="/dist/client/main.js"></script>
+  </body>
+</html>
