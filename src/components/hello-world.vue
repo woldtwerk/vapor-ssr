@@ -46,4 +46,8 @@ h1 {
   background: rgba(170, 59, 255, 0.1);
   border: 2px solid transparent;
 }
+
+button {
+  cursor: pointer;
+}
 </style>

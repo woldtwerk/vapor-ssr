@@ -5,6 +5,7 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>vite-project</title>
+    <link rel="stylesheet" href="/dist/ssr/main.css">
   </head>
   <body>
     <div id="app">
@@ -30,7 +31,7 @@ h1 {
   color: #aa3bff;
   background: rgba(170, 59, 255, 0.1);
   border: 2px solid transparent;
-}</style><link rel="stylesheet" href="/foo.css"></template>
+}</style></template>
         <hello-world msg="I'm a nested component"><template shadowrootmode="open"><section id="center"><h1>I&#39;m a nested component</h1><button type="button" class="counter"> Count is 0</button><h2>Default slot</h2><slot></slot><h3>Named slot</h3><slot name="named"></slot></section><style>#center {
   display: flex;
   flex-direction: column;
@@ -53,7 +54,7 @@ h1 {
   color: #aa3bff;
   background: rgba(170, 59, 255, 0.1);
   border: 2px solid transparent;
-}</style><link rel="stylesheet" href="/foo.css"></template> </hello-world>
+}</style></template> </hello-world>
         <p slot="named">This is the named slot content.</p>
       </hello-world>
     </div>
